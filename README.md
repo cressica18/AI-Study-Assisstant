@@ -316,7 +316,7 @@ On the frontend, all API calls are wrapped in try/catch blocks. Network failures
 
 ## Demo Video
 
-[Demo video link to be added]
+[https://drive.google.com/file/d/1uCq-NBW8BFTGkFcNOtxpusLqJkx1cdeg/view?usp=drive_link]
 
 ## Challenges Faced
 
